@@ -1,0 +1,5 @@
+{
+  "name": "House Price Predictor mini project ",
+  "description": "A clean, aesthetic house price prediction tool based on linear regression analysis of area, bedrooms, and age.",
+  "requestFramePermissions": []
+}
